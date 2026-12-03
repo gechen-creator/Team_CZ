@@ -29,10 +29,10 @@ Material:
     m_Ints: []
     m_Floats:
     - _Glossiness: 0.4
-    - _Smoothness: 0.4
+    - _Smoothness: 0.175
     m_Colors:
-    - _BaseColor: {r: 0.75471693, g: 0.5175284, b: 0.40939832, a: 1}
-    - _Color: {r: 0.75471693, g: 0.51752836, b: 0.4093983, a: 1}
+    - _BaseColor: {r: 0.36400002, g: 0.25025, b: 0.19716668, a: 1}
+    - _Color: {r: 0.364, g: 0.25024998, b: 0.19716665, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &226025741228169490
