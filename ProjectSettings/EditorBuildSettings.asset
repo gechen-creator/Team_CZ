@@ -6,9 +6,10 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/SampleScene.unity
-    guid: 99c9720ab356a0642a771bea13969a05
+    path: Assets/Scenes/Soggiorno.unity
+    guid: acd42ea940cf78a49a3a166031057b66
   m_configObjects:
+    ByteDance.PICO.XR.Settings: {fileID: 11400000, guid: 8dd1979d6ac787c46a8eebe86a284797, type: 2}
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: f4c0c807e968f0b499b15d298333bba7, type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: a7ff40e3a55b228478d9c1672d1df297, type: 2}
